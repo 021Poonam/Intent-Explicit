@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+       android:layout_marginTop="10dp"
+
+        app:srcCompat="@drawable/poonam" />
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="150dp">
+
+        <TextView
+            android:id="@+id/textView2"
+            android:layout_width="match_parent"
+            android:layout_height="150dp"
+            android:layout_gravity="center"
+            android:gravity="center"
+            android:textSize="15dp"
+            android:textStyle="italic"
+            android:text="
+            I am a driven engineering student with a strong foundation in Electronics and Communication Engineering integrated with Artificial Intelligence. I have a eager to grow and learn .
+As joining the PR Head at IEEE IGDTUW, I have developed my leadership and communication strengths by building robust networks in the tech community.
+My first internship at Wayspire provided me with hands-on experience in Python, Machine Learning, and Artificial Intelligence—which gave me real-world experience . I have been Good at Academics , my continuous growth in my CGPA and recent sgpa in 4th semester is 9.09 which is declared today these has demonstrated this that I am a hardworking student and my previous academic performance throughout school, scoring 90% in 12th grade
+My technical skills are diverse, ranging from C, C++, Python , java."
+             />
+
+    </ScrollView>
+
+    <ImageView
+        android:id="@+id/imageView2"
+        android:layout_width="match_parent"
+        android:layout_height="200dp"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        app:srcCompat="@drawable/lapi" />
+
+    <Button
+        android:id="@+id/button2"
+        android:layout_width="100dp"
+        android:layout_height="50dp"
+        android:layout_gravity="center"
+        android:layout_margin="20dp"
+        android:background="@color/grey"
+        android:text="CLICK ME"
+        android:textColor="@color/black"
+        android:textStyle="italic" />
+
+
+</LinearLayout>
